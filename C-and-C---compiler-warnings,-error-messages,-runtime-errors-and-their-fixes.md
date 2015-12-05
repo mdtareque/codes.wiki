@@ -16,15 +16,19 @@ large memory
 ### Assembly and intermediate code 
 
 Get readable assembly code
-`$ gcc -g -c void1.c`
-`$ objdump  -d -M intel -S void1.o`
+
+    $ gcc -g -c void1.c
+    $ objdump  -d -M intel -S void1.o
 
 get assembly code
-`$ gcc -S file.c`
+
+    $ gcc -S file.c
 
 get precossed output
-`$ gcc -E void1.c > void1.prep`
+
+    $ gcc -E void1.c > void1.prep
 
 get all #defines
-`$ gcc -dM -E  - < /dev/null`
+
+    $ gcc -dM -E  - < /dev/null
 
