@@ -24,3 +24,25 @@
     lspci | grep -i Network            # wifi-driver  
     sudo dmidecode -t 16               # max-ram  
     sudo update-alternatives --config java
+
+
+### Gparted
+
+- start with root user
+- unmount hard-disk
+- create partition table - MBR or MSDOS default one, GPT (GUID Partition table) not compatible with windows in few scenarios
+- create ext4 or ntfs partitions of required sizes
+- hit 'apply' operation
+
+As partitions are created using root user, one needs to be root to copy paster contents in this newly created drives. solution once and for all is to transfer ownership to normal user
+
+    # assert drives are mounted
+    $ sudo chown -R mtkuser:mtkuser /media/mnt/*
+    $ umount /dev/sdbx
+
+
+
+
+mount /dev/sda3 /mnt/
+chown -R AlexN:AlexN /mnt/
+umount /dev/sda3
