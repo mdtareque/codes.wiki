@@ -1,8 +1,6 @@
 * Includes
 
 
-<pre>
-<code>
     #include<map>
     #include <set>
     #include <list>
@@ -24,8 +22,6 @@
     #include <sstream>
     #include <iostream>
     #include <algorithm>
-</code>
-</pre>
 
 * int/double to string
 
