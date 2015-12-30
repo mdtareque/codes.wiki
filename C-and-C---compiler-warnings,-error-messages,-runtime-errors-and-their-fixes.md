@@ -32,3 +32,6 @@ get all #defines
 
     $ gcc -dM -E  - < /dev/null
 
+
+sscanf can't be passed cpp string, it needs a char array of char pointer
+
