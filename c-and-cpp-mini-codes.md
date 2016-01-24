@@ -12,3 +12,9 @@
         size_t startpos = str.find_first_not_of(" \t");
         if( string::npos != startpos ) 
             str = str.substr( startpos );
+
+* set::lower_bound(x)  
+    http://stackoverflow.com/questions/11229934/why-is-stdsetlower-boundx-effectively-defined-as-the-smallest-number  
+    http://www.cplusplus.com/reference/set/set/lower_bound/
+
+   
