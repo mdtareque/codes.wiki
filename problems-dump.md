@@ -9,4 +9,6 @@ srm622-d2-500/boxesDiv2/tc/https://community.topcoder.com/stat?c=problem_stateme
 
 footnotes bookmarks:  
 tc stats
-https://community.topcoder.com/stat?c=room_stats&rd=5070&rm=150893
+https://community.topcoder.com/stat?c=room_stats&rd=5070&rm=150893  
+http://apps.topcoder.com/forums/?module=Category&categoryID=14  
+http://apps.topcoder.com/wiki/display/tc/Algorithm+Problem+Set+Analysis  
