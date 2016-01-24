@@ -18,3 +18,5 @@
     http://www.cplusplus.com/reference/set/set/lower_bound/
 
    
+* vector.resize(n,n)  
+    http://www.cplusplus.com/reference/vector/vector/resize/
