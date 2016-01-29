@@ -12,7 +12,8 @@
     w1 = np.insert(w1, 2, 1, axis=1)  # inserts 1 in 2nd position in each 1d array
 
 ## Legend 
-    add labels to plot item you want legend for and just call `plt.legend()` before `plt.show()`
+
+add labels to plot item you want legend for and just call `plt.legend()` before `plt.show()`
 
 # Numpy
 
