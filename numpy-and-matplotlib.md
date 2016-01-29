@@ -34,3 +34,7 @@ add labels to plot item you want legend for and just call `plt.legend()` before 
     >>> a[0:, 1:2].flatten()
     array([5, 6, 7])
 
+
+
+http://stackoverflow.com/questions/4700614/how-to-put-the-legend-out-of-the-plot  
+http://scipy.github.io/old-wiki/pages/Numpy_Example_List#arange.28.29
