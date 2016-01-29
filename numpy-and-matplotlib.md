@@ -23,3 +23,13 @@
     np.dot(a, b)            # dot product
     a.flatten()             # flattens nd array to 1d
     
+## slicing
+
+    >>> a = np.array([[1, 5], [2, 6], [3, 7]])
+    >>> a[0:, 1:2]
+    array([[5],
+       [6],
+       [7]])
+    >>> a[0:, 1:2].flatten()
+    array([5, 6, 7])
+
