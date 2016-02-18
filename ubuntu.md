@@ -46,3 +46,17 @@ As partitions are created using root user, one needs to be root to copy paster c
 mount /dev/sda3 /mnt/
 chown -R AlexN:AlexN /mnt/
 umount /dev/sda3
+
+
+## Linux setup
+
+
+- Change grub timeout to 1 in /etc/default/grub
+- enable auto-login
+- Add firefox, terminal to auto-start (search 'startup' in dash)
+- change clock settings to display day, AM/PM
+- auto-mount drives
+- create a bin directory and add the link to reusable code and links. Add bin to path in bashrc
+- install vim youtube-dl vlc git
+- sublime editor download tar from website
+- sudo apt-get install python-numpy python-scipy python-matplotlib ipython ipython-notebook
