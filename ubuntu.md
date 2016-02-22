@@ -60,4 +60,4 @@ umount /dev/sda3
 - install vim youtube-dl vlc git
 - sublime editor download tar from website
 - sudo apt-get install python-numpy python-scipy python-matplotlib ipython ipython-notebook
-- sudo apt-get install firmware-b43-installer bcmwl-kernel-source # fix wireless
+- sudo apt-get install firmware-b43-installer bcmwl-kernel-source # fix wireless (http://linuxwireless.org/en/users/Drivers/b43/#Ubuntu.2FDebian)
