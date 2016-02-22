@@ -48,7 +48,7 @@ chown -R AlexN:AlexN /mnt/
 umount /dev/sda3
 
 
-## Linux setup
+## Linux setup from scratch
 
 
 - Change grub timeout to 1 in /etc/default/grub
@@ -60,3 +60,4 @@ umount /dev/sda3
 - install vim youtube-dl vlc git
 - sublime editor download tar from website
 - sudo apt-get install python-numpy python-scipy python-matplotlib ipython ipython-notebook
+- sudo apt-get install firmware-b43-installer bcmwl-kernel-source # fix wireless
