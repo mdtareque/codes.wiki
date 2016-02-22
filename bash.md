@@ -10,3 +10,13 @@
 * <kbd>Ctrl</kbd> + <kbd>b</kbd>        Jump backward one character
 * <kbd>Ctrl</kbd> + <kbd>u</kbd>        Delete till start of line
 * <kbd>Ctrl</kbd> + <kbd>k</kbd>        Delete till end of line
+
+GetLast command
+
+    $ type gl
+    gl is a function
+    gl () 
+    { 
+        fc -ln "$1" "$1" | sed '1s/^[[:space:]]*//'
+    }
+
