@@ -7,7 +7,7 @@ srm195-d2-250/rounder/tc/https://community.topcoder.com/stat?c=problem_solution&
 srm622-d2-500/boxesDiv2/tc/https://community.topcoder.com/stat?c=problem_statement&pm=13192&rd=15855&rm=322388&cr=23309757
 
 contest-632 dp http://codeforces.com/blog/entry/43493
-
+dp https://www.hackerrank.com/contests/hourrank-6/challenges
 
 footnotes bookmarks:  
 tc stats
