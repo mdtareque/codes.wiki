@@ -57,7 +57,14 @@ umount /dev/sda3
 - change clock settings to display day, AM/PM
 - auto-mount drives
 - create a bin directory and add the link to reusable code and links. Add bin to path in bashrc
-- install vim youtube-dl vlc git
+- install vim vlc git
 - sublime editor download tar from website
 - sudo apt-get install python-numpy python-scipy python-matplotlib ipython ipython-notebook
 - sudo apt-get install firmware-b43-installer bcmwl-kernel-source # fix wireless (http://linuxwireless.org/en/users/Drivers/b43/#Ubuntu.2FDebian)
+- sudo apt-get install python-pip
+- pip install nltk
+
+youtube-dl (https://rg3.github.io/youtube-dl/download.html)
+
+    sudo wget https://yt-dl.org/downloads/2016.03.14/youtube-dl -O /usr/local/bin/youtube-dl
+    sudo chmod a+rx /usr/local/bin/youtube-dl
