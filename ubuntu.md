@@ -82,12 +82,13 @@ Other installs
 
 - take screenshot at regular intervals
 
-    #!/bin/bash
-    # set delay=10 and export it
+    #!/bin/bash  
+    # set delay=10 and export it  
     echo 'pwd= '`pwd`'delay= '$delay
     while [[ 1 == 1 ]] ;
     do
-	scrot '%H%M%S.png' -d$delay
+        scrot '%H%M%S.png' -d$delay
     done
+
 
 
