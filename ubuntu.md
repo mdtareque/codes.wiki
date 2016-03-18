@@ -78,3 +78,16 @@ Other installs
 - openjdk-7-jdk openjdk-7-jre
 - tomcat7
 - scrot # screenshot
+
+
+- take screenshot at regular intervals
+
+    #!/bin/bash
+    # set delay=10 and export it
+    echo 'pwd= '`pwd`'delay= '$delay
+    while [[ 1 == 1 ]] ;
+    do
+	scrot '%H%M%S.png' -d$delay
+    done
+
+
