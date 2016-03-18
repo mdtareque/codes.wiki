@@ -68,3 +68,12 @@ youtube-dl (https://rg3.github.io/youtube-dl/download.html)
 
     sudo wget https://yt-dl.org/downloads/2016.03.14/youtube-dl -O /usr/local/bin/youtube-dl
     sudo chmod a+rx /usr/local/bin/youtube-dl
+
+ssh connectionr efused port 22
+http://askubuntu.com/questions/254530/ssh-refusing-connection
+
+Other installs
+
+- eclipse
+- openjdk-7-jdk openjdk-7-jre
+- tomcat7
