@@ -77,3 +77,4 @@ Other installs
 - eclipse
 - openjdk-7-jdk openjdk-7-jre
 - tomcat7
+- scrot # screenshot
