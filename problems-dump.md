@@ -9,6 +9,12 @@ srm622-d2-500/boxesDiv2/tc/https://community.topcoder.com/stat?c=problem_stateme
 contest-632 dp http://codeforces.com/blog/entry/43493
 dp https://www.hackerrank.com/contests/hourrank-6/challenges
 
+
+srm-685
+group and subgroup #sets c++ #vector #itertor
+modified dfs find minimum among product of sums of two adjacency matrix
+
+
 footnotes bookmarks:  
 tc stats
 https://community.topcoder.com/stat?c=room_stats&rd=5070&rm=150893  
