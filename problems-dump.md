@@ -18,7 +18,8 @@ modified dfs find minimum among product of sums of two adjacency matrix
 
 codefight
 https://codefights.com/tournaments/zvkWxcQargLznnzMo
-https://codefights.com/tournaments/zjgz2Wz4giXPMHDPn
+https://codefights.com/tournaments/zjgz2Wz4giXPMHDPn  (bubble sort restricted)
+https://codefights.com/tournaments/WfahSJi52PpZqro7k  (abc...xyz) to (zyx...cba) , point in time of movement
 
 footnotes bookmarks:  
 tc stats
