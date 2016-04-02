@@ -25,7 +25,7 @@ https://codefights.com/challenge/JniZDbhDmb97REtXj/solutions  how to create a dy
 https://codefights.com/tournaments/jKgy2u4RgxmADRgE4  hard tree and 7segment bugfix problem and completion  
 https://codefights.com/tournaments/SFHW3iKvKSjg3JfCH  distance of 2 nodes in graph and bitwise and of N numbers  
 https://codefights.com/tournaments/v3uZiMJHTEiYaiRpH/C remove every kth element  
-
+https://codefights.com/tournaments/5fkRaD8ybkMG23Eqz/C  c++ set and java hashSet both codes
 
 
 
