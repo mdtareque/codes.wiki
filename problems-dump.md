@@ -34,6 +34,7 @@ https://codefights.com/tournaments/nhmrb4ji2zRWmvihL/A  permutation shift
 
 check  
 https://codefights.com/challenge/fG9x4dnT84Bn4ETAA  factorial to prime power representation
+https://codefights.com/tournaments/oqSdEkuibFKuy2nBL/B  check palindrome with one pair swap , count of 0s in factorial of l to r
 
 footnotes bookmarks:  
 tc stats
