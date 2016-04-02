@@ -20,3 +20,25 @@
    
 * vector.resize(n,n)  
     http://www.cplusplus.com/reference/vector/vector/resize/
+
+
+
+
+sprial matrix filling
+
+    int[][] spiralNumbers(int n) {
+    int[][] re = new int[n][n];
+    int l = 0, t = 0, r = n - 1, d = n - 1, c = 1;
+    while (l <= r) {
+        for (int i = l; i <= r; i++) re[t][i] = c++;
+        t++;
+        for (int i = t; i <= d; i++) re[i][r] = c++;
+        r--;
+        for (int i = r; i >= l; i--) re[d][i] = c++;
+        d--;
+        for (int i = d; i >= t; i--) re[i][l] = c++;
+        l++;
+    }
+    return re;
+    }
+
