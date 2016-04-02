@@ -29,6 +29,12 @@ https://codefights.com/tournaments/5fkRaD8ybkMG23Eqz/C  c++ set and java hashSet
 https://codefights.com/tournaments/nhmrb4ji2zRWmvihL/A  permutation shift  
 
 
+
+
+
+check  
+https://codefights.com/challenge/fG9x4dnT84Bn4ETAA  factorial to prime power representation
+
 footnotes bookmarks:  
 tc stats
 https://community.topcoder.com/stat?c=room_stats&rd=5070&rm=150893  
