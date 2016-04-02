@@ -20,7 +20,13 @@ codefight
 https://codefights.com/tournaments/zvkWxcQargLznnzMo  
 https://codefights.com/tournaments/zjgz2Wz4giXPMHDPn  (bubble sort restricted)  
 https://codefights.com/tournaments/WfahSJi52PpZqro7k  (abc...xyz) to (zyx...cba) , point in time of movement  
-https://codefights.com/tournaments/LEzkF8gwv6YcHnKPi/C  spiral matrix creation
+https://codefights.com/tournaments/LEzkF8gwv6YcHnKPi/C  spiral matrix creation  
+https://codefights.com/challenge/JniZDbhDmb97REtXj/solutions  how to create a dynamic 2d int array and return using object cast  
+
+
+
+
+
 footnotes bookmarks:  
 tc stats
 https://community.topcoder.com/stat?c=room_stats&rd=5070&rm=150893  
