@@ -27,14 +27,16 @@ https://codefights.com/tournaments/SFHW3iKvKSjg3JfCH  distance of 2 nodes in gra
 https://codefights.com/tournaments/v3uZiMJHTEiYaiRpH/C remove every kth element  
 https://codefights.com/tournaments/5fkRaD8ybkMG23Eqz/C  c++ set and java hashSet both codes  
 https://codefights.com/tournaments/nhmrb4ji2zRWmvihL/A  permutation shift  
-
+https://codefights.com/tournaments/LFEdpfvzPhQTk2ziJ  amicable number  
+https://codefights.com/tournaments/kN9EkoPKGZhbgDFnt/B  max number of trailing zeros in which base 
 
 
 
 
 check  
 https://codefights.com/challenge/fG9x4dnT84Bn4ETAA  factorial to prime power representation
-https://codefights.com/tournaments/oqSdEkuibFKuy2nBL/B  check palindrome with one pair swap , count of 0s in factorial of l to r
+https://codefights.com/tournaments/oqSdEkuibFKuy2nBL/B  check palindrome with one pair swap , count of 0s in factorial of l to r  
+https://codefights.com/tournaments/Bg3FxEPn23m9K63xW/C  inverse permutation
 
 footnotes bookmarks:  
 tc stats
