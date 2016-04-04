@@ -36,7 +36,9 @@ https://codefights.com/tournaments/kN9EkoPKGZhbgDFnt/B  max number of trailing z
 check  
 https://codefights.com/challenge/fG9x4dnT84Bn4ETAA  factorial to prime power representation
 https://codefights.com/tournaments/oqSdEkuibFKuy2nBL/B  check palindrome with one pair swap , count of 0s in factorial of l to r  
-https://codefights.com/tournaments/Bg3FxEPn23m9K63xW/C  inverse permutation
+https://codefights.com/tournaments/Bg3FxEPn23m9K63xW/C  inverse permutation  
+https://codefights.com/challenge/7TwiqnDwZTZGBT9sA  150 digit primes in e decimal part 
+
 
 footnotes bookmarks:  
 tc stats
