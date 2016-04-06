@@ -30,7 +30,7 @@ https://codefights.com/tournaments/nhmrb4ji2zRWmvihL/A  permutation shift
 https://codefights.com/tournaments/LFEdpfvzPhQTk2ziJ  amicable number  
 https://codefights.com/tournaments/kN9EkoPKGZhbgDFnt/B  max number of trailing zeros in which base 
 
-
+https://codefights.com/tournaments/TwG3FwrXer9BMdQd8/C IsOneSwapEnoughForMakingPalindrome, number of paths from 0,0 to n,m ; simplify absolute path of unix
 
 
 check  
