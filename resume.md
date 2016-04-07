@@ -6,3 +6,6 @@
 - links to pintos project, pythonanywhere web2py
 - links to Stackoverflow profile, coding contest-websites handles
 - Project under Prof. Govindarajulu Sem1 - dec-15 https://github.com/mdtareque/concurrentDataStructures
+
+
+https://www.quora.com/How-can-an-average-programmer-get-their-resume-noticed-by-Google-What-kind-of-excellence-does-Google-hope-to-see-on-resumes/answer/Ahmed-Aly?share=95f56ba8
