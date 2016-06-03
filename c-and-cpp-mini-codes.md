@@ -22,6 +22,13 @@
     http://www.cplusplus.com/reference/vector/vector/resize/
 
 
+links refferred to while coding generic writer with for_each and template function
+http://stackoverflow.com/questions/7397768/choice-between-vectorresize-and-vectorreserve  
+http://stackoverflow.com/questions/12001410/what-is-the-reason-behind-cbegin-cend  
+http://stackoverflow.com/questions/12490508/c-get-vector-type  
+http://en.cppreference.com/w/cpp/language/function_template  
+ 
+
 
 
 sprial matrix filling
