@@ -5,4 +5,8 @@ https://www.hackerearth.com/november-clash-15/algorithm/sleeping-and-eating-cats
 check output of 
 https://www.hackerearth.com/january-easy-16/problems/
 
-http://www.codeforces.com/contest/670
+check later
+
+http://www.codeforces.com/contest/670  
+https://developers.google.com/edu/c++/cpp-in-depth#how-google-works  
+[link of codeforeces related to c++ fast io]
