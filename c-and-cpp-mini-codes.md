@@ -31,6 +31,11 @@ http://en.cppreference.com/w/cpp/language/function_template
 priority queue good explanation on ordering
 http://stackoverflow.com/questions/10765586/priority-queue-of-pairs-in-reverse-order
 
+Check and burn
+http://en.cppreference.com/w/cpp/algorithm/  
+http://en.cppreference.com/w/cpp/utility/functional/  
+
+
 sprial matrix filling
 
     int[][] spiralNumbers(int n) {
