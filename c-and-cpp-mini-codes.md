@@ -28,8 +28,8 @@ http://stackoverflow.com/questions/12001410/what-is-the-reason-behind-cbegin-cen
 http://stackoverflow.com/questions/12490508/c-get-vector-type  
 http://en.cppreference.com/w/cpp/language/function_template  
  
-
-
+priority queue good explanation on ordering
+http://stackoverflow.com/questions/10765586/priority-queue-of-pairs-in-reverse-order
 
 sprial matrix filling
 
