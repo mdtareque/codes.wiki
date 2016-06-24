@@ -40,8 +40,14 @@ https://codefights.com/tournaments/Bg3FxEPn23m9K63xW/C  inverse permutation
 https://codefights.com/challenge/7TwiqnDwZTZGBT9sA  150 digit primes in e decimal part 
 
 
+cfg wins  
+https://codefights.com/tournaments/J2CeN8zMvqeGK2Z5G
+
 footnotes bookmarks:  
 tc stats
 https://community.topcoder.com/stat?c=room_stats&rd=5070&rm=150893  
 http://apps.topcoder.com/forums/?module=Category&categoryID=14  
 http://apps.topcoder.com/wiki/display/tc/Algorithm+Problem+Set+Analysis  
+
+
+
