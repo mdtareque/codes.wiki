@@ -32,6 +32,8 @@ https://codefights.com/tournaments/kN9EkoPKGZhbgDFnt/B  max number of trailing z
 
 https://codefights.com/tournaments/TwG3FwrXer9BMdQd8/C IsOneSwapEnoughForMakingPalindrome, number of paths from 0,0 to n,m ; simplify absolute path of unix
 
+dp number of tower of height h   
+https://codefights.com/tournaments/2cJ27xpsJJiXp5Mig/B
 
 check  
 https://codefights.com/challenge/fG9x4dnT84Bn4ETAA  factorial to prime power representation
