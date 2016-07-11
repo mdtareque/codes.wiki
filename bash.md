@@ -20,3 +20,14 @@ GetLast command
         fc -ln "$1" "$1" | sed '1s/^[[:space:]]*//'
     }
 
+### Shell Brace expansion
+
+    $ FILE="example.tar.gz"
+    $ echo "${FILE%%.*}"
+    example
+    $ echo "${FILE%.*}"
+    example.tar
+    $ echo "${FILE#*.}"
+    tar.gz
+    $ echo "${FILE##*.}"
+    gz
