@@ -21,3 +21,15 @@ save and load list/dict to file
     mydict2 = pickle.load(pkl_file)
     pkl_file.close()
 
+write to file
+
+    f = open("out", "w")
+    s = "abc"
+    f.write(s.encode("UTF-8"))
+    f.close()
+
+Get interactive python history of commands/code run so far
+
+    import readline
+    for i in range(readline.get_current_history_length()):
+         print readline.get_history_item(i + 1)
