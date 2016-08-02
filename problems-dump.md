@@ -39,8 +39,8 @@ check
 https://codefights.com/challenge/fG9x4dnT84Bn4ETAA  factorial to prime power representation
 https://codefights.com/tournaments/oqSdEkuibFKuy2nBL/B  check palindrome with one pair swap , count of 0s in factorial of l to r  
 https://codefights.com/tournaments/Bg3FxEPn23m9K63xW/C  inverse permutation  
-https://codefights.com/challenge/7TwiqnDwZTZGBT9sA  150 digit primes in e decimal part 
-
+https://codefights.com/challenge/7TwiqnDwZTZGBT9sA  150 digit primes in e decimal part  
+https://codefights.com/tournaments/9cbfhR556mfxfioWD/B  queue in front of mall, color of shirt, what is longest queue?  
 
 cfg wins  
 https://codefights.com/tournaments/J2CeN8zMvqeGK2Z5G
