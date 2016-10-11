@@ -4,9 +4,9 @@ https://www.youtube.com/channel/UC0RhatS1pyxInC00YKjjBqQ/playlists
 - [ ] DBMS
 - [ ] Sorting
 - [ ] Graph
-- [ ] Queue
+- [ ] Queue ![](http://progressed.io/bar/100?title=done)
 - [ ] Stack 
-- [ ] Linked List ![](http://progressed.io/bar/80?title=done)
+- [ ] Linked List ![](http://progressed.io/bar/100?title=done)
 - [ ] Array
 
 ## youtube iderserve
