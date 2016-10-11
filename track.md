@@ -29,7 +29,7 @@ https://www.youtube.com/channel/UC0RhatS1pyxInC00YKjjBqQ/playlists
  - [ ] Graph                    101
  - [ ] Strings                  100
  - [ ] Advanced Data Structure  95
- - [ ] Linked Lists             87
+ - [ ] Linked Lists             87  [ 11/87 ![](http://progressed.io/bar/12.65?title=done) ]
  - [ ] Bit Magic                67
  - [ ] Sorting                  64
  - [ ] Matrix                   62
@@ -74,7 +74,7 @@ https://www.youtube.com/channel/UC0RhatS1pyxInC00YKjjBqQ/playlists
 
 
 ## CodeAccepted https://codeaccepted.wordpress.com/2014/02/15/output-the-answer-modulo-109-7/
-4 of 12 blogs read
+4 of 12 blogs read ![](http://progressed.io/bar/30?title=done) 
 
 ## dabblepoint
 
