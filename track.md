@@ -1,13 +1,13 @@
 ## youtube geeksforgeeks 
 https://www.youtube.com/channel/UC0RhatS1pyxInC00YKjjBqQ/playlists
 
-- [ ] DBMS
-- [ ] Sorting
-- [ ] Graph
-- [ ] Queue ![](http://progressed.io/bar/100?title=done)
-- [ ] Stack 
-- [ ] Linked List ![](http://progressed.io/bar/100?title=done)
-- [ ] Array
+- [ ] DBMS 3
+- [x] Sorting 10 ![](http://progressed.io/bar/100?title=done)
+- [x] Graph 13 ![](http://progressed.io/bar/100?title=done)
+- [x] Queue 2 ![](http://progressed.io/bar/100?title=done)
+- [x] Stack 5 ![](http://progressed.io/bar/100?title=done)
+- [x] Linked List 10 ![](http://progressed.io/bar/100?title=done)
+- [ ] Array 28 
 
 ## youtube iderserve
  https://www.youtube.com/channel/UCMNkvKnD3mo3Jj9eTwJllWw/playlists?flow=grid&sort=lad&view=1
@@ -16,6 +16,10 @@ https://www.youtube.com/channel/UC0RhatS1pyxInC00YKjjBqQ/playlists
 ## Topcoder tutorials
  https://www.topcoder.com/community/data-science/data-science-tutorials/
 
+
+## Design like questions only 
+http://codekata.com/  
+interviewbit system design  
 
 
 ## geeksforgeeks
