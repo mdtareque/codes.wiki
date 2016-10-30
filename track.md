@@ -14,6 +14,29 @@ https://www.youtube.com/channel/UC0RhatS1pyxInC00YKjjBqQ/playlists
 ## youtube iderserve
  https://www.youtube.com/channel/UCMNkvKnD3mo3Jj9eTwJllWw/playlists?flow=grid&sort=lad&view=1
 
+![](http://progressed.io/bar/100?title=done) 
+Linked List 8 https://www.youtube.com/playlist?list=PLamzFoFxwoNiAFTHWT-v7jtLAGbMn0Mar    
+Bit Manipulation 4  
+Mathematical Algo, Probability  
+Stack 3  
+KMP  2  
+
+
+Imp
+programming interview question  88  
+Trees  20  
+dp  21  
+BST 4  
+Binary Search 8  
+
+
+pending  
+Strings 11 of 14  https://www.youtube.com/playlist?list=PLamzFoFxwoNigGUa4TRpRk-2SNaGhmypH  
+Recursion 7 of 11  https://www.youtube.com/playlist?list=PLamzFoFxwoNhjM4XzXJpszrukwKj3tvDL 
+Arrays 6 of 26 https://www.youtube.com/playlist?list=PLamzFoFxwoNjw4EpaVZzP-8lqWA9hOmnD   
+
+
+
 
 ## Topcoder tutorials
  https://www.topcoder.com/community/data-science/data-science-tutorials/
@@ -80,9 +103,6 @@ interviewbit system design
 
 
 ## CodeAccepted https://codeaccepted.wordpress.com/2014/02/15/output-the-answer-modulo-109-7/
-4 of 12 blogs read ![](http://progressed.io/bar/30?title=done) 
-
-## dabblepoint
-
+12 of 12 blogs read ![](http://progressed.io/bar/100?title=done) 
 
 <!-- ![](http://progressed.io/bar/80?title=done)  -->
