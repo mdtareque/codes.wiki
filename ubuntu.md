@@ -70,6 +70,7 @@ youtube-dl (https://rg3.github.io/youtube-dl/download.html)
     sudo chmod a+rx /usr/local/bin/youtube-dl
     # for ffmpeg on 14.04 follow
     https://www.faqforge.com/linux/how-to-install-ffmpeg-on-ubuntu-14-04/
+    and https://askubuntu.com/questions/452595/cannot-add-ppa-behind-proxy-ubuntu-14-04
 
 ssh connectionr efused port 22
 http://askubuntu.com/questions/254530/ssh-refusing-connection
