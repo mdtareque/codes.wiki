@@ -72,6 +72,12 @@ youtube-dl (https://rg3.github.io/youtube-dl/download.html)
     https://www.faqforge.com/linux/how-to-install-ffmpeg-on-ubuntu-14-04/
     and https://askubuntu.com/questions/452595/cannot-add-ppa-behind-proxy-ubuntu-14-04
 
+examples:
+ 
+     youtube-dl --datebefore 20170420 -v --skip-download --get-filename  -o "MJ2/%(autonumber)s %(timestamp)s %(filesize)s %(filesize_approx)s %(upload_date)s %(title)s.%(ext)s" -f 'bestvideo[ext=mp4]+bestaudio[ext=m4a]/mp4' ytuser:Mesbauddinmollah > mj.filesize
+    youtube-dl --max-downloads 100 --limit-rate 5M 
+
+
 ssh connectionr efused port 22
 http://askubuntu.com/questions/254530/ssh-refusing-connection
 
